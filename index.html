@@ -43,7 +43,27 @@
     nav {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
       gap: 0.75rem;
+    }
+
+    .pension {
+      display: grid;
+      gap: 0.75rem;
+      padding: 1rem;
+      border: 1px solid #c9d8e6;
+      border-radius: 0.75rem;
+    }
+
+    .pension h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .pension p {
+      margin: 0;
+      color: #42617e;
+      font-size: 0.875rem;
     }
 
     nav a {
@@ -60,6 +80,11 @@
       color: #164675;
       font-weight: 650;
       text-decoration: none;
+    }
+
+    .pension a {
+      min-height: 2.75rem;
+      padding: 0.5rem 0.75rem;
     }
 
     nav a:hover {
@@ -88,9 +113,16 @@
   <main>
     <h1>Monitoring Area 2</h1>
     <nav aria-label="Aplikasi monitoring">
-      <a href="https://script.google.com/macros/s/AKfycbx-84lRurPn8rq3-36NxUnlqMIDD2Sb0Mlgt620uVLskmEllSBI-8LJ66aYJ6A6zl0X/exec">
-        Monitoring Pensiun <span aria-hidden="true">→</span>
-      </a>
+      <section class="pension" aria-labelledby="pension-title">
+        <h2 id="pension-title">Monitoring Pensiun</h2>
+        <a href="https://script.google.com/a/macros/bprmodex.com/s/AKfycbx-84lRurPn8rq3-36NxUnlqMIDD2Sb0Mlgt620uVLskmEllSBI-8LJ66aYJ6A6zl0X/exec">
+          Akun kantor <span aria-hidden="true">→</span>
+        </a>
+        <a href="https://script.google.com/macros/s/AKfycbx-84lRurPn8rq3-36NxUnlqMIDD2Sb0Mlgt620uVLskmEllSBI-8LJ66aYJ6A6zl0X/exec">
+          Akun pribadi <span aria-hidden="true">→</span>
+        </a>
+        <p>Jika muncul “Halaman Tidak Ditemukan”, buka portal di jendela privat dan masuk dengan satu akun Google yang punya akses.</p>
+      </section>
       <a href="https://monitoring-likuiditas-area-2.web.app/">
         Monitoring Likuiditas <span aria-hidden="true">→</span>
       </a>
