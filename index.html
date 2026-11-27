@@ -4,24 +4,97 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="refresh" content="0; url=https://script.google.com/macros/s/AKfycbx-84lRurPn8rq3-36NxUnlqMIDD2Sb0Mlgt620uVLskmEllSBI-8LJ66aYJ6A6zl0X/exec">
-  <title>MODEx Monitoring Pensiunan Area 2</title>
+  <title>Monitoring Area 2</title>
   <style>
-    :root { color-scheme: light; font: 100%/1.5 system-ui, sans-serif; color: #152f49; background: #eff4f8; }
-    body { min-height: 100vh; margin: 0; display: grid; place-items: center; }
-    main { box-sizing: border-box; width: min(32rem, calc(100% - 2rem)); padding: clamp(1.25rem, 6vw, 2.5rem); border: 1px solid #c9d8e6; border-radius: 1rem; background: white; }
-    h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 2.15rem); line-height: 1.2; }
-    p { margin: 1rem 0 1.5rem; }
-    a { display: inline-block; padding: .75rem 1rem; border-radius: .5rem; color: white; background: #164f93; text-decoration: none; font-weight: 650; }
-    a:hover { text-decoration: underline; }
-    a:focus-visible { outline: 3px solid #1768be; outline-offset: 3px; }
+    :root {
+      color-scheme: light;
+      font: 100%/1.5 system-ui, sans-serif;
+      color: #152f49;
+      background: #eff4f8;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      align-items: center;
+      margin: 0;
+      background: linear-gradient(155deg, #e1edf5, #f8fafc 70%);
+    }
+
+    main {
+      box-sizing: border-box;
+      width: min(47rem, calc(100% - 2rem));
+      margin: 2rem auto;
+      padding: clamp(1.25rem, 6vw, 3rem);
+      border: 1px solid #c9d8e6;
+      border-radius: 1.25rem;
+      background: #fff;
+      box-shadow: 0 1.25rem 3rem rgb(21 47 73 / 9%);
+    }
+
+    h1 {
+      margin: 0 0 1.5rem;
+      font-size: clamp(1.75rem, 5vw, 2.75rem);
+      line-height: 1.15;
+      letter-spacing: -0.035em;
+    }
+
+    nav {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    nav a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      box-sizing: border-box;
+      min-height: 4.5rem;
+      padding: 1rem;
+      border: 1px solid #c9d8e6;
+      border-radius: 0.75rem;
+      background: #f1f6fb;
+      color: #164675;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background: #e2edf8;
+      text-decoration: underline;
+    }
+
+    nav a:focus-visible {
+      outline: 3px solid #1768be;
+      outline-offset: 3px;
+    }
+
+    nav a span {
+      flex-shrink: 0;
+      font-size: 1.25rem;
+    }
+
+    @media (max-width: 36rem) {
+      nav {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>MODEx Monitoring Pensiunan Area 2</h1>
-    <p>Membuka halaman masuk MODEx.</p>
-    <a href="https://script.google.com/macros/s/AKfycbx-84lRurPn8rq3-36NxUnlqMIDD2Sb0Mlgt620uVLskmEllSBI-8LJ66aYJ6A6zl0X/exec">Buka MODEx</a>
+    <h1>Monitoring Area 2</h1>
+    <nav aria-label="Aplikasi monitoring">
+      <a href="https://script.google.com/macros/s/AKfycbx-84lRurPn8rq3-36NxUnlqMIDD2Sb0Mlgt620uVLskmEllSBI-8LJ66aYJ6A6zl0X/exec">
+        Monitoring Pensiun <span aria-hidden="true">→</span>
+      </a>
+      <a href="https://monitoring-likuiditas-area-2.web.app/">
+        Monitoring Likuiditas <span aria-hidden="true">→</span>
+      </a>
+    </nav>
   </main>
 </body>
 </html>
